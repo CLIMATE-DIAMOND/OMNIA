@@ -37,4 +37,4 @@ The table below summarizes the files included in the `SuppXLS` folder. Each scen
 | `Scen_99_UPS_BIO_Ressource_MagPie` | Structure for updating bioenergy resource constraints<br>using the soft-link with the MAgPIE model. | Not applied in any scenario<br>(structure available) |
 | `Scen_99_TRA_BehaviouralChange` | Structure for constraining the market potential<br>of battery electric vehicles through the<br>behavioural change model soft-link. | Scenario Baseline policy |
 | `Scen_99_PWR_openTEPES` | Structure for constraining electricity trade<br>between European countries using the<br>openTEPES soft-link. | Not applied in any scenario<br>(structure available) |
-| `Scen_99_AGR-UPS_Emissions_MagPie` | Structure for incorporating LULUCF emissions<br>from the MAgPIE soft-link. | Scenario Baseline policy |
+| `Scen_99_AGR-UPS_Emissions_MagPie` | Structure for incorporating LULUCF emissions<br>from the MAgPIE soft-link. | Not applied in any scenario<br>(structure available) |
